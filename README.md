@@ -9,7 +9,7 @@ pricing, inventory, and logistics.
 
 ## Projects
 
-**[College football rankings with eigenvectors](https://github.com/YOUR-USERNAME/cfb-eigenvector-rankings)**
+**[College football rankings with eigenvectors](https://github.com/tuckerjwilcox/cfb-eigenvector-rankings)**
 
 Ranked 136 teams from 808 games in the 2025 season with two linear
 algebra methods, then compared the results to the AP Poll. The stronger
